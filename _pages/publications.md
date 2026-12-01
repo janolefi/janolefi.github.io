@@ -11,7 +11,7 @@ Note that I got married in January 2026 and changed my last name from Koslik to 
 ## Peer-reviewed papers
 
 - **Fischer, J.-O.** (2026)<br>
-["Efficient smoothness selection for nonparametric Markov-switching models via quasi restricted maximum likelihood"](https://arxiv.org/abs/2411.11498)<br>
+["Efficient smoothness selection for nonparametric Markov-switching models via quasi restricted maximum likelihood"](https://link.springer.com/article/10.1007/s11222-026-11055-9)<br>
 *Statistics and Computing*, in press.
 - **Fischer, J.-O.** (2026)<br>
 ["Fast and scalable inference in hidden Markov models with Gaussian fields"](https://www.tandfonline.com/doi/full/10.1080/10618600.2026.2760482)<br>
