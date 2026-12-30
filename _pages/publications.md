@@ -44,12 +44,15 @@ Note that I got married in January 2026 and changed my last name from Koslik to 
 
 ## Preprints
 
+- **Fischer, J.-O.**, McClintock, B. T., Kristensen, K. (2026)<br>
+["Banded likelihood enables fast fitting of state-switching animal movement models subject to measurement error or irregular sampling"](https://arxiv.org/abs/2612.26271)<br>
+*arXiv preprint*, arXiv:2612.26271.
 - Dupont, F., McClintock, B. T., **Fischer, J.-O.**, Marcoux, M., Hussey, N. E., Auger-Méthé, M. (2026)<br>
 ["Inferring resource selection and utilization distributions from irregular and error-prone animal tracking data"](https://arxiv.org/abs/2606.12566)<br>
 *arXiv preprint*, arXiv:2606.12566, under review.
 - Michels, R., Bajons, R., **Fischer, J.-O.** (2026)<br>
-["Integrating Unsupervised and Supervised Learning for the Prediction of Defensive Schemes in American football."](https://arxiv.org/abs/2602.10784)<br>
-*arXiv preprint*, arXiv:2602.10784
+["Integrating Unsupervised and Supervised Learning for the Prediction of Defensive Schemes in American football"](https://arxiv.org/abs/2602.10784)<br>
+*arXiv preprint*, arXiv:2602.10784.
 - Ammann, K., Adam, T., **Koslik, J.-O.** (2026)<br>
 ["Non-Homogeneous Markov-Switching Generalized Additive Models for Location, Scale, and Shape"](https://arxiv.org/abs/2601.03760)<br>
 *arXiv preprint*, arXiv:2601.03760, under review.
