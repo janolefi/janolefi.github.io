@@ -10,28 +10,28 @@ Note that I got married in January 2026 and changed my last name from Koslik to 
 
 ## Peer-reviewed papers
 
-- **Fischer, J.-O.** (2026)<br>
+- **Fischer, J.-O.** (2027)<br>
 ["Efficient smoothness selection for nonparametric Markov-switching models via quasi restricted maximum likelihood"](https://link.springer.com/article/10.1007/s11222-026-11055-9)<br>
-*Statistics and Computing*, 37(12).
+*Statistics and Computing*, 37, 12.
 - **Fischer, J.-O.** (2026)<br>
 ["Fast and scalable inference in hidden Markov models with Gaussian fields"](https://www.tandfonline.com/doi/full/10.1080/10618600.2026.2760482)<br>
 *Journal of Computational and Graphical Statistics*, in press.<br>
-[Accepted manuscpript](../files/HMMs_GFs.pdf) · [Supplement](../files/HMMs_GFs_supplement.pdf)
-- **Fischer, J.-O.**, Dupont, F., Auger-Méthé, M., Marcoux, M., Hussey, N., Heckman, N. (2026)<br>
+[Accepted manuscript](../files/HMMs_GFs.pdf) · [Supplement](../files/HMMs_GFs_supplement.pdf)
+- **Fischer, J.-O.**, Dupont, F., Auger-Méthé, M., Marcoux, M., Hussey, N. E., Heckman, N. (2026)<br>
 ["Flexible unimodal density estimation in hidden Markov models"](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70390)<br>
-*Methods in Ecology and Evolution*. 17(10), 2994-3005.
+*Methods in Ecology and Evolution*, 17(10), 2994-3005.
 - Vienken, M. N., **Fischer, J.-O.**, Langrock, R. (2026)<br>
-["Inference on state occupancy in covariate-driven hidden Markov models."](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210x.70361)<br>
+["Inference on state occupancy in covariate-driven hidden Markov models"](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210x.70361)<br>
 *Methods in Ecology and Evolution*, 17(8), 2436-2448.
-- **Koslik, J.-O.**, Feldmann, C.C., Mews, S., Michels, R., Langrock, R. (2025)<br>
+- **Koslik, J.-O.**, Feldmann, C. C., Mews, S., Michels, R., Langrock, R. (2025)<br>
 ["Inference on the state process of periodically inhomogeneous hidden Markov models for animal behavior"](https://projecteuclid.org/journals/annals-of-applied-statistics/volume-19/issue-4/Inference-on-the-state-process-of-periodically-inhomogeneous-hidden-Markov/10.1214/25-AOAS2107.full)<br>
 *The Annals of Applied Statistics*, 19(4), 2724-2737.
-- Bajons, R., **Koslik, J.-O.**, Michels, R., & Ötting, M. (2026)<br>
+- Bajons, R., **Koslik, J.-O.**, Michels, R., Ötting, M. (2026)<br>
 ["PEP: a tackle value measuring the prevention of expected points"](https://www.degruyterbrill.com/document/doi/10.1515/jqas-2024-0099/html)<br>
 *Journal of Quantitative Analysis in Sports*, 22(1), 35-51.
 - Mews, S., **Koslik, J.-O.**, Langrock, R. (2025)<br>
 ["How to build your latent Markov model: The role of time and space"](https://journals.sagepub.com/eprint/UETXXCFDY4HKBWZRNHI3/full)<br>
-*Statistical Modelling*, 2025; 25(6), 481-507.
+*Statistical Modelling*, 25(6), 481-507.
 - **Koslik, J.-O.** (2025)<br>
 ["Hidden semi-Markov models with inhomogeneous state dwell-time distributions"](https://www.sciencedirect.com/science/article/pii/S0167947325000477)<br>
 *Computational Statistics & Data Analysis*, 209, 108171.
@@ -40,7 +40,7 @@ Note that I got married in January 2026 and changed my last name from Koslik to 
 *Journal of Open Research Software*, 13(1).
 - Michels, R., **Koslik, J.-O.** (2024)<br>
 ["On the combination of data smoothing and Markov-switching models"](https://academic.oup.com/jrsssc/advance-article-abstract/doi/10.1093/jrsssc/qlad110/7609864?login=false)<br>
-*Journal of the Royal Statistical Society – Series C: Applied Statistics*, 73(3), 557-560.
+*Journal of the Royal Statistical Society – Series C: Applied Statistics*, 73(3), 557-560. Letter to the Editor.
 
 ## Preprints
 
